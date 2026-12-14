@@ -78,9 +78,9 @@
         <ul><li>Used PySpark at C3 AI to spread big data workloads across cluster nodes.</li><li>Built pipelines from a fleet of transactional databases into reporting views, and tuned them for 40% better efficiency.</li><li>Prepared data for predictive models that detected electricity theft.</li></ul>
       </div>
       <div class="de-group">
-        <h3>Cloud, DevOps &amp; tooling</h3>
-        <div class="tags"><span class="tag">Azure Functions</span><span class="tag">Logic Apps</span><span class="tag">Container Apps</span><span class="tag">Blob Storage</span><span class="tag">Microsoft Entra</span><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Terraform</span><span class="tag">Git &amp; GitHub</span><span class="tag">GitHub Actions</span><span class="tag">Bicep</span><span class="tag">Azure DevOps</span><span class="tag">Claude Code</span><span class="tag">GitHub Copilot</span></div>
-        <ul><li>Orchestrated document pipelines with Azure Functions and Logic Apps, moving data from Cosmos DB to Azure SQL.</li><li>Moved the team's code to GitHub with branching and pull requests.</li><li>Use Claude Code to build Airflow DAGs, dbt models and Python ETL in about half the time.</li></ul>
+        <h3>Developer tooling &amp; AI-assisted development</h3>
+        <div class="tags"><span class="tag">Git &amp; GitHub</span><span class="tag">Branching &amp; pull requests</span><span class="tag">Claude Code</span><span class="tag">GitHub Copilot</span><span class="tag">Visual Studio</span></div>
+        <ul><li>Moved the team's code to GitHub with branching and pull requests.</li><li>Use Claude Code to build Airflow DAGs, dbt models and Python ETL in about half the time.</li><li>See <a href="#cloud">Cloud engineering</a> for infrastructure and CI/CD.</li></ul>
       </div>
       <div class="de-group">
         <h3>BI &amp; data serving</h3>
@@ -103,7 +103,7 @@
     <div class="de-groups">
       <div class="de-group">
         <h3>Cloud infrastructure</h3>
-        <div class="tags"><span class="tag">Azure Container Apps</span><span class="tag">Container Registry</span><span class="tag">Azure Functions</span><span class="tag">Logic Apps</span><span class="tag">Azure SQL server &amp; database</span><span class="tag">Data Factory</span><span class="tag">Cosmos DB (serverless)</span><span class="tag">Blob &amp; Queue Storage</span><span class="tag">Entra ID sign-in</span><span class="tag">Managed identities</span><span class="tag">RBAC</span><span class="tag">Bicep</span><span class="tag">Azure CLI</span><span class="tag">AWS</span></div>
+        <div class="tags"><span class="tag">Azure Container Apps</span><span class="tag">Container Registry</span><span class="tag">Azure Functions</span><span class="tag">Logic Apps</span><span class="tag">Azure SQL server &amp; database</span><span class="tag">Data Factory</span><span class="tag">Cosmos DB (serverless)</span><span class="tag">Blob &amp; Queue Storage</span><span class="tag">Entra ID sign-in</span><span class="tag">Managed identities</span><span class="tag">RBAC</span><span class="tag">Bicep</span><span class="tag">Terraform</span><span class="tag">Azure CLI</span><span class="tag">AWS</span></div>
         <ul><li>Provisioned and run the full stack for two production AI apps: a containerized chat app, plus serverless functions, a workflow, a document database, storage and queues for the extractor.</li><li>Set up an Azure SQL server and database for reporting. It accepts Entra ID sign-in only, with no SQL passwords, and its schema is managed through numbered migrations tested locally in Docker. Data Factory loads it for Power BI.</li><li>Secured them with Entra ID sign-in, managed identities and least-privilege role assignments, so data access needs no keys or connection strings.</li><li>Defined the core resources as code in Bicep, so environments can be recreated and reviewed.</li><li>Built in resilience: a dead-letter queue for failed documents, de-duplication by content hash, and serverless services that scale to zero.</li></ul>
       </div>
       <div class="de-group">
