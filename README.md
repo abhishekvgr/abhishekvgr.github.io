@@ -6,7 +6,7 @@ Personal portfolio site, hosted on GitHub Pages.
 
 1. Sign in to GitHub and create a new **public** repository named exactly `<your-github-username>.github.io`
    (for example `abhishekvengati.github.io`).
-2. Upload `index.html`, `profile.jpg`, all the `.html` pages, `style.css`, the `fun/` and `mlai/` folders and this `README.md` to the repository
+2. Upload `index.html`, `profile.jpg`, all the `.html` pages, `style.css`, the `fun/`, `mlai/` and `pm/` folders and this `README.md` to the repository
    (**Add file → Upload files**, then **Commit changes**).
 3. Open **Settings → Pages**. Under **Build and deployment**, set **Source** to **Deploy from a branch**,
    choose **main** and **/ (root)**, then **Save**.
@@ -17,7 +17,7 @@ Or from the command line:
 ```bash
 git clone https://github.com/<your-github-username>/<your-github-username>.github.io
 cd <your-github-username>.github.io
-# copy the .html pages, style.css, profile.jpg, fun/, mlai/ and README.md into this folder
+# copy the .html pages, style.css, profile.jpg, fun/, mlai/, pm/ and README.md into this folder
 git add .
 git commit -m "Add portfolio site"
 git push
@@ -25,8 +25,8 @@ git push
 
 ## Updating
 
-- Pages: `index.html` (home), `data-engineering.html`, `ml-ai.html`, `fun-projects.html`.
-  Styles are shared in `style.css`. The top menu is repeated in each page, so update all four when it changes.
+- Pages: `index.html` (home), `data-engineering.html`, `ml-ai.html`, `project-management.html`, `fun-projects.html`.
+  Styles are shared in `style.css`. The top menu is repeated in each page, so update all five when it changes.
 - Edit a page and push. The site updates within a minute or two.
 - Screenshots for the Fun projects section live in `fun/`. They come from the
   [AI-Skool](https://github.com/abhishekvgr/AI-Skool-Claude-AV) repo's example runs.
