@@ -32,6 +32,7 @@ git push
   [AI-Skool](https://github.com/abhishekvgr/AI-Skool-Claude-AV) repo's example runs.
 - `ml-ai.html` is the ML AI page (Purdue PGP courses and certificate). Course cards link to
   [Purdue-PGP-AI-ML](https://github.com/abhishekvgr/Purdue-PGP-AI-ML), where the exercises go.
+- Replace `resume.pdf` whenever your resume changes (keep the same file name so links keep working).
 
 ## Optional: custom domain
 
