@@ -253,3 +253,8 @@
   .cert-card figcaption .id { font-family: "JetBrains Mono", monospace; font-size: 12.5px; }
   .creds.one { grid-template-columns: 1fr; }
   @media (max-width: 820px) { .cert-cards { grid-template-columns: 1fr; } }
+
+  /* Project design figure */
+  .project .design { grid-column: 1 / -1; margin: 0; }
+  .project .design img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
+  .project .design figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
