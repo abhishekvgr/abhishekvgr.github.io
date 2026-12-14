@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhishek Vengati — Data &amp; AI Engineer</title>
+<meta name="description" content="Abhishek Vengati — Data & AI Engineer with 15+ years building data warehouses, pipelines and production AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf8;
+    --surface: #ffffff;
+    --ink: #1b1f24;
+    --muted: #5b6470;
+    --line: #e6e2dc;
+    --accent: #1f4e79;
+    --accent-soft: #e8f0f8;
+    --warm: #c8693a;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Inter", system-ui, -apple-system, Segoe UI, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(251, 250, 248, 0.88);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  nav .brand { font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+  nav ul { display: flex; gap: 26px; list-style: none; }
+  nav ul a { color: var(--muted); font-size: 15px; font-weight: 500; }
+  nav ul a:hover { color: var(--ink); text-decoration: none; }
+
+  /* Hero */
+  header.hero { padding: 96px 0 72px; }
+  .eyebrow {
+    font-family: "JetBrains Mono", monospace; font-size: 13px; color: var(--warm);
+    letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px;
+  }
+  .hero-top { display: flex; align-items: center; gap: 40px; }
+  .hero-top .text { flex: 1; }
+  .avatar {
+    width: 200px; height: 200px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+    border: 6px solid var(--surface); box-shadow: 0 0 0 1px var(--line), 0 12px 32px rgba(31,78,121,0.15);
+  }
+  .hero h1 { font-size: clamp(38px, 6vw, 60px); line-height: 1.08; letter-spacing: -0.03em; max-width: 820px; }
+  .hero h1 span { color: var(--accent); }
+  .hero p.lede { font-size: 20px; color: var(--muted); max-width: 680px; margin-top: 22px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 20px; border-radius: 999px; font-weight: 600; font-size: 15px;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn:hover { text-decoration: none; transform: translateY(-1px); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 64px; }
+  .stat { border-top: 2px solid var(--ink); padding-top: 14px; }
+  .stat b { display: block; font-size: 30px; letter-spacing: -0.02em; }
+  .stat span { color: var(--muted); font-size: 14px; }
+
+  /* Sections */
+  section { padding: 72px 0; border-top: 1px solid var(--line); }
+  .section-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 36px; }
+  .section-head .num { font-family: "JetBrains Mono", monospace; color: var(--warm); font-size: 14px; }
+  .section-head h2 { font-size: 32px; letter-spacing: -0.02em; }
+
+  /* About */
+  .about { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; }
+  .about p + p { margin-top: 16px; }
+  .about aside {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px;
+  }
+  .about aside h3 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 12px; }
+  .about aside li { list-style: none; padding: 8px 0; border-bottom: 1px dashed var(--line); font-size: 15px; }
+  .about aside li:last-child { border-bottom: 0; }
+
+  /* Projects */
+  .projects { display: grid; gap: 24px; }
+  .project {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 32px; display: grid; grid-template-columns: 1fr 220px; gap: 32px;
+  }
+  .project h3 { font-size: 23px; letter-spacing: -0.01em; }
+  .project .where { color: var(--muted); font-size: 14px; margin-top: 2px; }
+  .project dl { margin-top: 18px; display: grid; gap: 12px; }
+  .project dt { font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+  .project dd { margin-top: 2px; }
+  .metric {
+    background: var(--accent-soft); border-radius: 12px; padding: 22px;
+    display: flex; flex-direction: column; justify-content: center; text-align: center;
+  }
+  .metric b { font-size: 34px; color: var(--accent); letter-spacing: -0.02em; line-height: 1.1; }
+  .metric span { font-size: 14px; color: var(--muted); margin-top: 8px; }
+  .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 20px; }
+  .flow .node {
+    font-family: "JetBrains Mono", monospace; font-size: 12.5px;
+    border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 5px 10px;
+  }
+  .flow .arrow { color: var(--warm); font-weight: 700; }
+
+  /* Experience */
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before { content: ""; position: absolute; left: 6px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+  .job { position: relative; padding-bottom: 36px; }
+  .job:last-child { padding-bottom: 0; }
+  .job::before {
+    content: ""; position: absolute; left: -28px; top: 7px; width: 14px; height: 14px;
+    border-radius: 50%; background: var(--bg); border: 3px solid var(--accent);
+  }
+  .job header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  .job h3 { font-size: 20px; }
+  .job .dates { font-family: "JetBrains Mono", monospace; font-size: 13px; color: var(--muted); }
+  .job .co { color: var(--accent); font-weight: 600; }
+  .job ul { margin-top: 10px; padding-left: 18px; color: #333a42; }
+  .job li { margin-top: 6px; }
+  .earlier { margin-top: 28px; color: var(--muted); font-size: 15px; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .skill-group { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  .skill-group h3 { font-size: 15px; margin-bottom: 12px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 13px; padding: 4px 10px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); }
+
+  /* Creds */
+  .creds { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .creds div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  .creds h3 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 12px; }
+  .creds li { list-style: none; padding: 6px 0; }
+
+  /* Contact */
+  .contact { text-align: center; padding: 88px 0; }
+  .contact h2 { font-size: clamp(30px, 4.5vw, 44px); letter-spacing: -0.02em; }
+  .contact p { color: var(--muted); margin: 14px auto 30px; max-width: 520px; }
+  .contact .cta { justify-content: center; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 28px 0 40px; }
+
+  @media (max-width: 820px) {
+    nav ul { display: none; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .hero-top { flex-direction: column-reverse; align-items: flex-start; gap: 24px; }
+    .avatar { width: 120px; height: 120px; }
+    .about, .project, .creds { grid-template-columns: 1fr; }
+    .skills { grid-template-columns: 1fr; }
+    header.hero { padding: 64px 0 48px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Abhishek Vengati</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-top"><div class="text">
+    <div class="eyebrow">Data &amp; AI Engineer · Bay Area</div>
+    <h1>I build data pipelines and <span>production AI</span> that give people their hours back.</h1>
+    <p class="lede">15+ years building data warehouses, ETL pipelines and BI at Ubisoft, C3 AI and HF&amp;H Consultants. Today I ship RAG chatbots, AI agents and Airflow-orchestrated pipelines on Azure.</p>
+    </div>
+    <img class="avatar" src="profile.jpg" alt="Abhishek Vengati" onerror="this.remove()">
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See my work</a>
+      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Download resume</a>
+      <a class="btn" href="https://linkedin.com/in/abhishekvengati" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>15+</b><span>years in data engineering</span></div>
+      <div class="stat"><b>150K+</b><span>pages searchable by AI</span></div>
+      <div class="stat"><b>30 min → secs</b><span>contract clause lookups</span></div>
+      <div class="stat"><b>2 hrs → 5 min</b><span>data loads, automated</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head"><span class="num">01</span><h2>About</h2></div>
+    <div class="about">
+      <div>
+        <p>I've spent my career turning messy data into something people can trust and act on. I started in BI and data warehousing, then spent eight years at Ubisoft building warehouses and dashboards for player retention and global supply chain teams, and leading our migration from Teradata to Snowflake.</p>
+        <p>Today I lead the AI solutions initiative at HF&amp;H Consultants, where I build generative AI tools that read municipal franchise agreements, along with the Airflow and dbt pipelines underneath them. What I enjoy most is sitting down with the people who use the data, understanding what slows them down, and building something that makes their work easier.</p>
+      </div>
+      <aside>
+        <h3>Quick facts</h3>
+        <ul>
+          <li>📍 Pleasanton, CA</li>
+          <li>🎓 Postgraduate Program in AI &amp; ML, Purdue</li>
+          <li>☁️ Azure, Snowflake, Airflow, dbt</li>
+          <li>🤖 RAG, AI agents, evaluations, MCP</li>
+          <li>🤝 Trusted partner to business stakeholders</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head"><span class="num">02</span><h2>Selected projects</h2></div>
+    <div class="projects">
+
+      <article class="project">
+        <div>
+          <h3>Contracts AI Chatbot</h3>
+          <div class="where">HF&amp;H Consultants · Generative AI · Rolled out company-wide and to clients</div>
+          <dl>
+            <div><dt>Problem</dt><dd>Analysts spent about 30 minutes digging through 300+ page franchise agreements to find a single clause.</dd></div>
+            <div><dt>What I built</dt><dd>A RAG chatbot over ~500 agreements (150,000+ pages) with semantic chunking, custom indexing and OpenAI embeddings, plus maps, timelines and charts inside the chat.</dd></div>
+          </dl>
+          <div class="flow">
+            <span class="node">PDF agreements</span><span class="arrow">→</span>
+            <span class="node">Chunk + embed</span><span class="arrow">→</span>
+            <span class="node">Vector index</span><span class="arrow">→</span>
+            <span class="node">LLM</span><span class="arrow">→</span>
+            <span class="node">Streamlit app</span>
+          </div>
+        </div>
+        <div class="metric"><b>30 min → seconds</b><span>per clause lookup</span></div>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>AI Agreement Extractor</h3>
+          <div class="where">HF&amp;H Consultants · Document AI · Azure</div>
+          <dl>
+            <div><dt>Problem</dt><dd>Key contract fields were entered by hand, and early AI extraction wasn't accurate enough to trust.</dd></div>
+            <div><dt>What I built</dt><dd>An extractor using Azure Content Understanding, orchestrated by Azure Functions and Logic Apps, with an evaluation screen against golden QC data and a prompt-refinement feedback loop.</dd></div>
+          </dl>
+          <div class="flow">
+            <span class="node">Agreements</span><span class="arrow">→</span>
+            <span class="node">Content Understanding</span><span class="arrow">→</span>
+            <span class="node">Cosmos DB</span><span class="arrow">→</span>
+            <span class="node">Azure SQL</span><span class="arrow">→</span>
+            <span class="node">Power BI</span>
+          </div>
+        </div>
+        <div class="metric"><b>60% → 79%</b><span>extraction accuracy</span></div>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Self-Service Data Loads with Airflow</h3>
+          <div class="where">HF&amp;H Consultants · Data engineering · Airflow, dbt, Docker</div>
+          <dl>
+            <div><dt>Problem</dt><dd>Report data loads were manual, took 1–2 hours, and depended on one person.</dd></div>
+            <div><dt>What I built</dt><dd>Airflow on an Azure VM with Docker and Git-sync, orchestrated DAGs with retries and alerts, dbt transformations into Azure SQL, and code under GitHub version control.</dd></div>
+          </dl>
+          <div class="flow">
+            <span class="node">APIs + files</span><span class="arrow">→</span>
+            <span class="node">Airflow</span><span class="arrow">→</span>
+            <span class="node">dbt</span><span class="arrow">→</span>
+            <span class="node">Azure SQL</span><span class="arrow">→</span>
+            <span class="node">Power BI</span>
+          </div>
+        </div>
+        <div class="metric"><b>2 hrs → 5 min</b><span>and analysts run it themselves</span></div>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Teradata to Snowflake Migration</h3>
+          <div class="where">Ubisoft · Data platform · Team lead</div>
+          <dl>
+            <div><dt>Problem</dt><dd>Reporting for player activity and supply chain ran on a legacy Teradata warehouse.</dd></div>
+            <div><dt>What I did</dt><dd>Led the development team migrating ETLs and database objects to Snowflake, and coached developers, analysts and engineers on working in Snowflake.</dd></div>
+          </dl>
+          <div class="flow">
+            <span class="node">Teradata</span><span class="arrow">→</span>
+            <span class="node">Migrated ETL</span><span class="arrow">→</span>
+            <span class="node">Snowflake</span><span class="arrow">→</span>
+            <span class="node">Tableau / Power BI</span>
+          </div>
+        </div>
+        <div class="metric"><b>DAU · MAU · retention</b><span>reporting for global teams</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head"><span class="num">03</span><h2>Experience</h2></div>
+    <div class="timeline">
+      <div class="job">
+        <header><h3>Data/AI Engineer · <span class="co">HF&amp;H Consultants</span></h3><span class="dates">Mar 2025 – Present</span></header>
+        <ul>
+          <li>Lead the firm's AI solutions initiative: RAG chatbots, document-processing models and AI agents.</li>
+          <li>Set up Apache Airflow on Azure and built Airflow and dbt pipelines into Azure SQL, including a migration from Cosmos DB.</li>
+          <li>Designed Microsoft Fabric medallion models for Power BI dashboards on rates, agencies and franchise profiles.</li>
+          <li>Moved the team's code to GitHub and use Claude Code to ship pipeline automation in half the time.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <header><h3>Senior Data Engineer · <span class="co">Ubisoft</span></h3><span class="dates">Sep 2016 – Feb 2025</span></header>
+        <ul>
+          <li>Built warehouses and dashboards for player activity (cohorts, DAU, MAU, retention) and global supply chain teams.</li>
+          <li>Led the Teradata to Snowflake migration and implemented row-level security across database and reporting layers.</li>
+          <li>Ran training sessions that helped build a data-driven culture across the company.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <header><h3>Senior Data Engineer · <span class="co">C3 AI</span></h3><span class="dates">Apr 2014 – Aug 2016</span></header>
+        <ul>
+          <li>Used PySpark to distribute big data workloads and tuned pipelines for 40% better efficiency.</li>
+          <li>Prepared data for predictive models that detected electricity theft.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="earlier">Earlier: BI and data warehousing roles at Hyundai/Kia Motors, Toyota and MedAssets.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head"><span class="num">04</span><h2>Skills</h2></div>
+    <div class="skills">
+      <div class="skill-group"><h3>AI &amp; GenAI</h3><div class="tags">
+        <span class="tag">RAG pipelines</span><span class="tag">AI agents</span><span class="tag">Azure AI Foundry</span><span class="tag">Azure AI Search</span><span class="tag">Document Intelligence</span><span class="tag">OpenAI embeddings</span><span class="tag">MCP servers</span><span class="tag">Evaluations</span>
+      </div></div>
+      <div class="skill-group"><h3>Orchestration &amp; ETL</h3><div class="tags">
+        <span class="tag">Airflow</span><span class="tag">dbt</span><span class="tag">Azure Data Factory</span><span class="tag">Fabric</span><span class="tag">Informatica</span><span class="tag">Fivetran</span><span class="tag">Medallion architecture</span>
+      </div></div>
+      <div class="skill-group"><h3>Languages</h3><div class="tags">
+        <span class="tag">SQL</span><span class="tag">Python</span><span class="tag">PySpark</span><span class="tag">DAX</span><span class="tag">Pandas</span>
+      </div></div>
+      <div class="skill-group"><h3>Warehouses &amp; databases</h3><div class="tags">
+        <span class="tag">Snowflake</span><span class="tag">Azure SQL</span><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span><span class="tag">Cosmos DB</span><span class="tag">Teradata</span><span class="tag">Redshift</span>
+      </div></div>
+      <div class="skill-group"><h3>BI &amp; visualization</h3><div class="tags">
+        <span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Looker</span><span class="tag">MicroStrategy</span><span class="tag">Streamlit</span>
+      </div></div>
+      <div class="skill-group"><h3>Cloud &amp; DevOps</h3><div class="tags">
+        <span class="tag">Azure</span><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Terraform</span><span class="tag">GitHub</span><span class="tag">Azure DevOps</span><span class="tag">Claude Code</span>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section id="credentials">
+  <div class="wrap">
+    <div class="section-head"><span class="num">05</span><h2>Certifications &amp; education</h2></div>
+    <div class="creds">
+      <div>
+        <h3>Certifications</h3>
+        <ul>
+          <li>Microsoft Certified: Fabric Data Engineer Associate</li>
+          <li>Microsoft Certified: Power BI Data Analyst Associate</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li>Postgraduate Program in AI and Machine Learning, Purdue University</li>
+          <li>Master's in Computer/Electronics Engineering, Widener University</li>
+          <li>B.Tech in Engineering, DVR Engineering College</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's build something useful together.</h2>
+    <p>I'm open to Data &amp; AI Engineering roles. I'd love to hear what you're working on.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:abhishekvr@gmail.com">abhishekvr@gmail.com</a>
+      <a class="btn" href="https://linkedin.com/in/abhishekvengati" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Abhishek Vengati</footer>
+
+</body>
+</html>
