@@ -8,191 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #fbfaf8;
-    --surface: #ffffff;
-    --ink: #1b1f24;
-    --muted: #5b6470;
-    --line: #e6e2dc;
-    --accent: #1f4e79;
-    --accent-soft: #e8f0f8;
-    --warm: #c8693a;
-    --radius: 14px;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: "Inter", system-ui, -apple-system, Segoe UI, sans-serif;
-    background: var(--bg);
-    color: var(--ink);
-    line-height: 1.6;
-    font-size: 17px;
-  }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
-
-  /* Nav */
-  nav {
-    position: sticky; top: 0; z-index: 10;
-    background: rgba(251, 250, 248, 0.88);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--line);
-  }
-  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-  nav .brand { font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
-  nav ul { display: flex; gap: 26px; list-style: none; }
-  nav ul a { color: var(--muted); font-size: 15px; font-weight: 500; }
-  nav ul a:hover { color: var(--ink); text-decoration: none; }
-
-  /* Hero */
-  header.hero { padding: 96px 0 72px; }
-  .eyebrow {
-    font-family: "JetBrains Mono", monospace; font-size: 13px; color: var(--warm);
-    letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px;
-  }
-  .hero-top { display: flex; align-items: center; gap: 40px; }
-  .hero-top .text { flex: 1; }
-  .avatar {
-    width: 200px; height: 200px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
-    border: 6px solid var(--surface); box-shadow: 0 0 0 1px var(--line), 0 12px 32px rgba(31,78,121,0.15);
-  }
-  .hero h1 { font-size: clamp(38px, 6vw, 60px); line-height: 1.08; letter-spacing: -0.03em; max-width: 820px; }
-  .hero h1 span { color: var(--accent); }
-  .hero p.lede { font-size: 20px; color: var(--muted); max-width: 680px; margin-top: 22px; }
-  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 12px 20px; border-radius: 999px; font-weight: 600; font-size: 15px;
-    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
-  }
-  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-  .btn:hover { text-decoration: none; transform: translateY(-1px); }
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 64px; }
-  .stat { border-top: 2px solid var(--ink); padding-top: 14px; }
-  .stat b { display: block; font-size: 30px; letter-spacing: -0.02em; }
-  .stat span { color: var(--muted); font-size: 14px; }
-
-  /* Sections */
-  section { padding: 72px 0; border-top: 1px solid var(--line); }
-  .section-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 36px; }
-  .section-head .num { font-family: "JetBrains Mono", monospace; color: var(--warm); font-size: 14px; }
-  .section-head h2 { font-size: 32px; letter-spacing: -0.02em; }
-
-  /* About */
-  .about { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; }
-  .about p + p { margin-top: 16px; }
-  .about aside {
-    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px;
-  }
-  .about aside h3 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 12px; }
-  .about aside li { list-style: none; padding: 8px 0; border-bottom: 1px dashed var(--line); font-size: 15px; }
-  .about aside li:last-child { border-bottom: 0; }
-
-  /* Projects */
-  .projects { display: grid; gap: 24px; }
-  .project {
-    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 32px; display: grid; grid-template-columns: 1fr 220px; gap: 32px;
-  }
-  .project h3 { font-size: 23px; letter-spacing: -0.01em; }
-  .project .where { color: var(--muted); font-size: 14px; margin-top: 2px; }
-  .project dl { margin-top: 18px; display: grid; gap: 12px; }
-  .project dt { font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
-  .project dd { margin-top: 2px; }
-  .metric {
-    background: var(--accent-soft); border-radius: 12px; padding: 22px;
-    display: flex; flex-direction: column; justify-content: center; text-align: center;
-  }
-  .metric b { font-size: 34px; color: var(--accent); letter-spacing: -0.02em; line-height: 1.1; }
-  .metric span { font-size: 14px; color: var(--muted); margin-top: 8px; }
-  .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 20px; }
-  .flow .node {
-    font-family: "JetBrains Mono", monospace; font-size: 12.5px;
-    border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 5px 10px;
-  }
-  .flow .arrow { color: var(--warm); font-weight: 700; }
-
-  /* Fun projects */
-  .fun-intro { color: var(--muted); max-width: 720px; margin: -16px 0 32px; }
-  .fun-grid { display: grid; gap: 24px; }
-  .fun {
-    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 32px; display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start;
-  }
-  .fun.wide { grid-template-columns: 1fr; }
-  .fun h3 { font-size: 23px; letter-spacing: -0.01em; }
-  .fun .where { color: var(--muted); font-size: 14px; margin-top: 2px; }
-  .fun p { margin-top: 14px; }
-  .fun .prompt {
-    margin-top: 16px; padding: 12px 16px; border-left: 3px solid var(--warm);
-    background: var(--bg); border-radius: 0 8px 8px 0; font-size: 15px; font-style: italic; color: #333a42;
-  }
-  .fun .prompt b { font-style: normal; font-family: "JetBrains Mono", monospace; font-size: 11.5px; color: var(--warm); letter-spacing: 0.06em; text-transform: uppercase; display: block; margin-bottom: 2px; }
-  .fun .repo { display: inline-block; margin-top: 18px; font-weight: 600; font-size: 15px; }
-  .shots { display: grid; gap: 12px; }
-  .shots.two { grid-template-columns: 1.3fr 1fr; }
-  figure { margin: 0; }
-  figure img {
-    display: block; width: 100%; height: auto; border-radius: 10px;
-    border: 1px solid var(--line); box-shadow: 0 8px 24px rgba(27,31,36,0.08); background: #fff;
-  }
-  figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
-  .runs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 22px; }
-  .run { border: 1px solid var(--line); border-radius: 12px; padding: 18px; background: var(--bg); display: flex; flex-direction: column; }
-  .run b.big { font-size: 26px; color: var(--accent); letter-spacing: -0.02em; line-height: 1.1; }
-  .run h4 { font-size: 16px; margin-top: 10px; }
-  .run p { font-size: 14.5px; color: #333a42; margin-top: 6px; flex: 1; }
-  .run a { font-size: 14px; font-weight: 600; margin-top: 10px; }
-  .run.has-shot { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 2fr; gap: 20px; align-items: center; }
-  /* Experience */
-  .timeline { position: relative; padding-left: 28px; }
-  .timeline::before { content: ""; position: absolute; left: 6px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
-  .job { position: relative; padding-bottom: 36px; }
-  .job:last-child { padding-bottom: 0; }
-  .job::before {
-    content: ""; position: absolute; left: -28px; top: 7px; width: 14px; height: 14px;
-    border-radius: 50%; background: var(--bg); border: 3px solid var(--accent);
-  }
-  .job header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
-  .job h3 { font-size: 20px; }
-  .job .dates { font-family: "JetBrains Mono", monospace; font-size: 13px; color: var(--muted); }
-  .job .co { color: var(--accent); font-weight: 600; }
-  .job ul { margin-top: 10px; padding-left: 18px; color: #333a42; }
-  .job li { margin-top: 6px; }
-  .earlier { margin-top: 28px; color: var(--muted); font-size: 15px; }
-
-  /* Skills */
-  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .skill-group { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
-  .skill-group h3 { font-size: 15px; margin-bottom: 12px; }
-  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
-  .tag { font-size: 13px; padding: 4px 10px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); }
-
-  /* Creds */
-  .creds { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-  .creds div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
-  .creds h3 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 12px; }
-  .creds li { list-style: none; padding: 6px 0; }
-
-  /* Contact */
-  .contact { text-align: center; padding: 88px 0; }
-  .contact h2 { font-size: clamp(30px, 4.5vw, 44px); letter-spacing: -0.02em; }
-  .contact p { color: var(--muted); margin: 14px auto 30px; max-width: 520px; }
-  .contact .cta { justify-content: center; }
-  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 28px 0 40px; }
-
-  @media (max-width: 820px) {
-    nav ul { display: none; }
-    .stats { grid-template-columns: repeat(2, 1fr); }
-    .hero-top { flex-direction: column-reverse; align-items: flex-start; gap: 24px; }
-    .avatar { width: 120px; height: 120px; }
-    .about, .project, .creds, .fun, .shots.two, .runs, .run.has-shot { grid-template-columns: 1fr; }
-    .skills { grid-template-columns: 1fr; }
-    header.hero { padding: 64px 0 48px; }
-  }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -200,13 +16,14 @@
   <div class="wrap">
     <a class="brand" href="#top">Abhishek Vengati</a>
     <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#fun">Fun Projects</a></li>
+      <li><a href="#about" aria-current="page" style="color:var(--ink)">About</a></li>
+      <li><a href="#projects" aria-current="page" style="color:var(--ink)">Projects</a></li>
+      <li><a href="#experience" aria-current="page" style="color:var(--ink)">Experience</a></li>
+      <li><a href="#skills" aria-current="page" style="color:var(--ink)">Skills</a></li>
+      <li><a href="data-engineering.html">Data Engineering</a></li>
       <li><a href="ml-ai.html">ML AI</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="fun-projects.html">Fun Projects</a></li>
+      <li><a href="#contact" aria-current="page" style="color:var(--ink)">Contact</a></li>
     </ul>
   </div>
 </nav>
@@ -222,7 +39,8 @@
     </div>
     <div class="cta">
       <a class="btn primary" href="#projects">See my work</a>
-      <a class="btn" href="#fun">Fun projects</a>
+      <a class="btn" href="data-engineering.html">Data engineering</a>
+      <a class="btn" href="fun-projects.html">Fun projects</a>
       <a class="btn" href="https://linkedin.com/in/abhishekvengati" target="_blank" rel="noopener">LinkedIn</a>
     </div>
     <div class="stats">
@@ -340,92 +158,9 @@
   </div>
 </section>
 
-<section id="fun">
-  <div class="wrap">
-    <div class="section-head"><span class="num">03</span><h2>Fun projects</h2></div>
-    <p class="fun-intro">Side projects from <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV" target="_blank" rel="noopener">AI-Skool</a>, where I build small, useful automations with Claude Code. Each one follows the WAT pattern: a markdown <b>workflow</b> the <b>agent</b> follows, calling small Python <b>tools</b>. Each one starts from a one-line prompt and ends with a real result.</p>
-    <div class="fun-grid">
-
-      <article class="fun">
-        <div>
-          <h3>Newsletter Automation</h3>
-          <div class="where">Perplexity · Claude · Nano Banana · Gmail API</div>
-          <p>Give it a topic and it produces a finished newsletter as a Gmail draft. Perplexity researches the week's news with sources, Claude writes the issue, Nano Banana draws the infographics, and a Python tool renders email-safe HTML and creates the draft with the images inline.</p>
-          <div class="prompt"><b>The prompt</b>write a newsletter about Agentic AI</div>
-          <div class="flow">
-            <span class="node">Research</span><span class="arrow">→</span>
-            <span class="node">Write</span><span class="arrow">→</span>
-            <span class="node">Illustrate</span><span class="arrow">→</span>
-            <span class="node">Render HTML</span><span class="arrow">→</span>
-            <span class="node">Gmail draft</span>
-          </div>
-          <p>The result: a six-story issue with three generated images. The research cost about $0.02, and the three images took about 20 seconds.</p>
-          <a class="repo" href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/newsletter-automation/examples/2026-10-22-agentic-ai" target="_blank" rel="noopener">See the full run →</a>
-        </div>
-        <div class="shots two">
-          <figure><img src="fun/newsletter-gmail-draft.jpg" alt="Gmail draft of the Agentic AI newsletter" loading="lazy"><figcaption>The finished Gmail draft</figcaption></figure>
-          <figure><img src="fun/newsletter-infographic.jpg" alt="AI-generated infographic: AI agents analyze brain-cell data" loading="lazy"><figcaption>A generated infographic</figcaption></figure>
-        </div>
-      </article>
-
-      <article class="fun wide">
-        <div>
-          <h3>Scrapper</h3>
-          <div class="where">Firecrawl · Python · Google Sheets API</div>
-          <p>A web-scraping toolkit built on Firecrawl. Claude checks a site with one scrape before spending money, then plans the run. Three runs so far:</p>
-          <div class="runs">
-            <div class="run has-shot">
-              <div>
-                <b class="big">20 jobs · 24 credits</b>
-                <h4>Job board → Google Sheet</h4>
-                <p>Scraped the first 20 data engineering jobs on DailyRemote, opened each listing to get the company name hidden behind a paywall, and pushed 16 columns straight into a formatted Google Sheet.</p>
-                <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/scrapper/examples/2026-10-22-dailyremote-data-engineering" target="_blank" rel="noopener">See the run →</a>
-              </div>
-              <figure><img src="fun/jobs-sheet.jpg" alt="Google Sheet of 20 scraped data engineering jobs" loading="lazy"><figcaption>The Google Sheet it created</figcaption></figure>
-            </div>
-            <div class="run">
-              <b class="big">452 URLs · 2 credits</b>
-              <h4>Map any website</h4>
-              <p>One URL in: every indexed page on a coffee retailer's site, grouped by purpose (Shop, Visit, Learn and more), next to a full-page screenshot in a filterable page.</p>
-              <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/scrapper/examples/2026-10-22-bluebottle-sitemap" target="_blank" rel="noopener">See the run →</a>
-            </div>
-            <div class="run">
-              <b class="big">1 scrape</b>
-              <h4>Branding breakdown</h4>
-              <p>Full-page screenshots plus exact colors, fonts and button styles from a single call, turned into a plain-English explanation of why a site's brand works.</p>
-              <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/scrapper/examples/2026-10-22-openclaw-branding" target="_blank" rel="noopener">See the run →</a>
-            </div>
-            <div class="run">
-              <b class="big">Check first</b>
-              <h4>Lesson learned</h4>
-              <p>The job board was expected to have about 1,700 jobs. It actually had 249. A single probe scrape caught that before any real money was spent.</p>
-              <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/scrapper" target="_blank" rel="noopener">See the project →</a>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="fun">
-        <div>
-          <h3>Website Building</h3>
-          <div class="where">HTML · Tailwind · particles.js</div>
-          <p>A landing page for AV AI DE Society, a community of data engineers who use AI agents. Claude rebuilt a reference site's layout from a screenshot, ported two React background effects to plain JavaScript, and filled every section with real results from the other projects.</p>
-          <div class="prompt"><b>The prompt</b>I want you to spin up a new website for us… I basically want you to clone this website.</div>
-          <p>It took six prompts, from layout clone to brand pass to the final particle hero, with screenshot checks against the reference along the way.</p>
-          <a class="repo" href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/website%20building/examples/2026-10-22-de-society-site" target="_blank" rel="noopener">See the full run →</a>
-        </div>
-        <div class="shots">
-          <figure><img src="fun/website-hero.jpg" alt="AV AI DE Society landing page hero" loading="lazy"><figcaption>The finished landing page</figcaption></figure>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
 <section id="experience">
   <div class="wrap">
-    <div class="section-head"><span class="num">04</span><h2>Experience</h2></div>
+    <div class="section-head"><span class="num">03</span><h2>Experience</h2></div>
     <div class="timeline">
       <div class="job">
         <header><h3>Data/AI Engineer · <span class="co">HF&amp;H Consultants</span></h3><span class="dates">Mar 2025 – Present</span></header>
@@ -458,7 +193,7 @@
 
 <section id="skills">
   <div class="wrap">
-    <div class="section-head"><span class="num">05</span><h2>Skills</h2></div>
+    <div class="section-head"><span class="num">04</span><h2>Skills</h2></div>
     <div class="skills">
       <div class="skill-group"><h3>AI &amp; GenAI</h3><div class="tags">
         <span class="tag">RAG pipelines</span><span class="tag">AI agents</span><span class="tag">Azure AI Foundry</span><span class="tag">Azure AI Search</span><span class="tag">Document Intelligence</span><span class="tag">OpenAI embeddings</span><span class="tag">MCP servers</span><span class="tag">Evaluations</span>
@@ -479,12 +214,13 @@
         <span class="tag">Azure</span><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Terraform</span><span class="tag">GitHub</span><span class="tag">Azure DevOps</span><span class="tag">Claude Code</span>
       </div></div>
     </div>
+    <p class="more"><a href="data-engineering.html">See every data engineering tool I use →</a></p>
   </div>
 </section>
 
 <section id="credentials">
   <div class="wrap">
-    <div class="section-head"><span class="num">06</span><h2>Certifications &amp; education</h2></div>
+    <div class="section-head"><span class="num">05</span><h2>Certifications &amp; education</h2></div>
     <div class="creds">
       <div>
         <h3>Certifications</h3>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fun Projects — Abhishek Vengati</title>
+<meta name="description" content="Side projects by Abhishek Vengati: AI automations built with Claude Code, from newsletters to web scraping.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">Abhishek Vengati</a>
+    <ul>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="data-engineering.html">Data Engineering</a></li>
+      <li><a href="ml-ai.html">ML AI</a></li>
+      <li><a href="fun-projects.html" aria-current="page" style="color:var(--ink)">Fun Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+<header class="hero" id="top" style="padding-bottom:24px">
+  <div class="wrap">
+    <div class="eyebrow">Side projects · Built with Claude Code</div>
+    <h1>Fun <span>projects</span></h1>
+  </div>
+</header>
+<section id="fun" style="border-top:0;padding-top:24px">
+  <div class="wrap">
+        <p class="fun-intro">Side projects from <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV" target="_blank" rel="noopener">AI-Skool</a>, where I build small, useful automations with Claude Code. Each one follows the WAT pattern: a markdown <b>workflow</b> the <b>agent</b> follows, calling small Python <b>tools</b>. Each one starts from a one-line prompt and ends with a real result.</p>
+    <div class="fun-grid">
+
+      <article class="fun">
+        <div>
+          <h3>Newsletter Automation</h3>
+          <div class="where">Perplexity · Claude · Nano Banana · Gmail API</div>
+          <p>Give it a topic and it produces a finished newsletter as a Gmail draft. Perplexity researches the week's news with sources, Claude writes the issue, Nano Banana draws the infographics, and a Python tool renders email-safe HTML and creates the draft with the images inline.</p>
+          <div class="prompt"><b>The prompt</b>write a newsletter about Agentic AI</div>
+          <div class="flow">
+            <span class="node">Research</span><span class="arrow">→</span>
+            <span class="node">Write</span><span class="arrow">→</span>
+            <span class="node">Illustrate</span><span class="arrow">→</span>
+            <span class="node">Render HTML</span><span class="arrow">→</span>
+            <span class="node">Gmail draft</span>
+          </div>
+          <p>The result: a six-story issue with three generated images. The research cost about $0.02, and the three images took about 20 seconds.</p>
+          <a class="repo" href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/newsletter-automation/examples/2026-10-22-agentic-ai" target="_blank" rel="noopener">See the full run →</a>
+        </div>
+        <div class="shots two">
+          <figure><img src="fun/newsletter-gmail-draft.jpg" alt="Gmail draft of the Agentic AI newsletter" loading="lazy"><figcaption>The finished Gmail draft</figcaption></figure>
+          <figure><img src="fun/newsletter-infographic.jpg" alt="AI-generated infographic: AI agents analyze brain-cell data" loading="lazy"><figcaption>A generated infographic</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="fun wide">
+        <div>
+          <h3>Scrapper</h3>
+          <div class="where">Firecrawl · Python · Google Sheets API</div>
+          <p>A web-scraping toolkit built on Firecrawl. Claude checks a site with one scrape before spending money, then plans the run. Three runs so far:</p>
+          <div class="runs">
+            <div class="run has-shot">
+              <div>
+                <b class="big">20 jobs · 24 credits</b>
+                <h4>Job board → Google Sheet</h4>
+                <p>Scraped the first 20 data engineering jobs on DailyRemote, opened each listing to get the company name hidden behind a paywall, and pushed 16 columns straight into a formatted Google Sheet.</p>
+                <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/scrapper/examples/2026-10-22-dailyremote-data-engineering" target="_blank" rel="noopener">See the run →</a>
+              </div>
+              <figure><img src="fun/jobs-sheet.jpg" alt="Google Sheet of 20 scraped data engineering jobs" loading="lazy"><figcaption>The Google Sheet it created</figcaption></figure>
+            </div>
+            <div class="run">
+              <b class="big">452 URLs · 2 credits</b>
+              <h4>Map any website</h4>
+              <p>One URL in: every indexed page on a coffee retailer's site, grouped by purpose (Shop, Visit, Learn and more), next to a full-page screenshot in a filterable page.</p>
+              <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/scrapper/examples/2026-10-22-bluebottle-sitemap" target="_blank" rel="noopener">See the run →</a>
+            </div>
+            <div class="run">
+              <b class="big">1 scrape</b>
+              <h4>Branding breakdown</h4>
+              <p>Full-page screenshots plus exact colors, fonts and button styles from a single call, turned into a plain-English explanation of why a site's brand works.</p>
+              <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/scrapper/examples/2026-10-22-openclaw-branding" target="_blank" rel="noopener">See the run →</a>
+            </div>
+            <div class="run">
+              <b class="big">Check first</b>
+              <h4>Lesson learned</h4>
+              <p>The job board was expected to have about 1,700 jobs. It actually had 249. A single probe scrape caught that before any real money was spent.</p>
+              <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/scrapper" target="_blank" rel="noopener">See the project →</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="fun">
+        <div>
+          <h3>Website Building</h3>
+          <div class="where">HTML · Tailwind · particles.js</div>
+          <p>A landing page for AV AI DE Society, a community of data engineers who use AI agents. Claude rebuilt a reference site's layout from a screenshot, ported two React background effects to plain JavaScript, and filled every section with real results from the other projects.</p>
+          <div class="prompt"><b>The prompt</b>I want you to spin up a new website for us… I basically want you to clone this website.</div>
+          <p>It took six prompts, from layout clone to brand pass to the final particle hero, with screenshot checks against the reference along the way.</p>
+          <a class="repo" href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/website%20building/examples/2026-10-22-de-society-site" target="_blank" rel="noopener">See the full run →</a>
+        </div>
+        <div class="shots">
+          <figure><img src="fun/website-hero.jpg" alt="AV AI DE Society landing page hero" loading="lazy"><figcaption>The finished landing page</figcaption></figure>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Abhishek Vengati · <a href="index.html">Back to home</a></footer>
+</body>
+</html>

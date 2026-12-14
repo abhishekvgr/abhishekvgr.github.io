@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Engineering — Abhishek Vengati</title>
+<meta name="description" content="Data engineering skills and tools used by Abhishek Vengati: Airflow, dbt, Fabric, Snowflake, SQL, Python, PySpark, Azure and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">Abhishek Vengati</a>
+    <ul>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="data-engineering.html" aria-current="page" style="color:var(--ink)">Data Engineering</a></li>
+      <li><a href="ml-ai.html">ML AI</a></li>
+      <li><a href="fun-projects.html">Fun Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">15+ years · Pipelines, warehouses &amp; BI</div>
+    <h1>Data <span>engineering</span> toolkit</h1>
+    <p class="lede">The skills and tools I've used to move, model and serve data at HF&amp;H Consultants, Ubisoft, C3 AI and earlier BI roles, from legacy ETL to Airflow, dbt and Microsoft Fabric.</p>
+  </div>
+</header>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="section-head"><span class="num">01</span><h2>How I build a pipeline</h2></div>
+    <div class="arch">
+      <div class="stage"><span class="n">01 · Sources</span><h3>Ingest from</h3><div class="tags"><span class="tag">REST APIs</span><span class="tag">Web scraping</span><span class="tag">Transactional DBs</span><span class="tag">Files &amp; Excel</span><span class="tag">Access</span><span class="tag">Survey data</span></div></div>
+      <div class="stage"><span class="n">02 · Ingest</span><h3>Move &amp; orchestrate</h3><div class="tags"><span class="tag">Airflow</span><span class="tag">Azure Data Factory</span><span class="tag">Fivetran</span><span class="tag">Informatica</span><span class="tag">Logic Apps</span></div></div>
+      <div class="stage"><span class="n">03 · Transform</span><h3>Model &amp; clean</h3><div class="tags"><span class="tag">dbt</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">PySpark</span><span class="tag">Pandas</span></div></div>
+      <div class="stage"><span class="n">04 · Store</span><h3>Warehouse &amp; lakehouse</h3><div class="tags"><span class="tag">Snowflake</span><span class="tag">Fabric lakehouse</span><span class="tag">Azure SQL</span><span class="tag">SQL Server</span><span class="tag">Cosmos DB</span></div></div>
+      <div class="stage"><span class="n">05 · Serve</span><h3>Report &amp; apps</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Looker</span><span class="tag">MicroStrategy</span><span class="tag">Streamlit</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <div class="section-head"><span class="num">02</span><h2>Skills &amp; tools</h2></div>
+    <div class="de-groups">
+      <div class="de-group">
+        <h3>Orchestration &amp; pipelines</h3>
+        <div class="tags"><span class="tag">Apache Airflow</span><span class="tag">dbt</span><span class="tag">Azure Data Factory</span><span class="tag">Informatica</span><span class="tag">Fivetran</span><span class="tag">Power Automate</span><span class="tag">ETL / ELT</span></div>
+        <ul><li>Set up Airflow on an Azure Ubuntu VM with Docker and Git-sync, with DAGs that retry and alert on failure.</li><li>Built Airflow and dbt pipelines into Azure SQL, including a migration off Cosmos DB.</li><li>Moved manual loads to self-service: a 1–2 hour job now runs in under 5 minutes.</li></ul>
+      </div>
+      <div class="de-group">
+        <h3>Lakehouse &amp; data modeling</h3>
+        <div class="tags"><span class="tag">Microsoft Fabric</span><span class="tag">Medallion architecture</span><span class="tag">Lakehouse</span><span class="tag">Dimensional modeling</span><span class="tag">Data warehousing</span></div>
+        <ul><li>Designed Fabric models on bronze, silver and gold layers that feed Power BI dashboards.</li><li>Migrated legacy Excel, Access and Power Automate ETL into a single Fabric lakehouse as one source of truth.</li><li>Microsoft Certified: Fabric Data Engineer Associate.</li></ul>
+      </div>
+      <div class="de-group">
+        <h3>Warehouses &amp; databases</h3>
+        <div class="tags"><span class="tag">Snowflake</span><span class="tag">Teradata</span><span class="tag">Azure SQL Database</span><span class="tag">SQL Server</span><span class="tag">Cosmos DB</span><span class="tag">PostgreSQL</span><span class="tag">Amazon Redshift</span></div>
+        <ul><li>Led the team that migrated ETLs and database objects from Teradata to Snowflake at Ubisoft.</li><li>Built warehouses for player retention (cohorts, DAU, MAU) and global supply chain reporting.</li><li>Implemented row-level security across database and reporting layers.</li></ul>
+      </div>
+      <div class="de-group">
+        <h3>SQL &amp; programming</h3>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">CTEs</span><span class="tag">Window functions</span><span class="tag">Performance tuning</span><span class="tag">Python</span><span class="tag">PySpark</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">DAX</span></div>
+        <ul><li>Wrote and tuned advanced SQL; optimized data models that improved efficiency by up to 40%.</li><li>Built Python and dbt ETL for complex datasets such as survey data and application back ends.</li><li>Wrote Python that pulls demographic data through APIs and web scraping.</li></ul>
+      </div>
+      <div class="de-group">
+        <h3>Big data &amp; distributed processing</h3>
+        <div class="tags"><span class="tag">Apache Spark</span><span class="tag">PySpark</span><span class="tag">Kafka</span><span class="tag">Hadoop</span><span class="tag">Hive</span></div>
+        <ul><li>Used PySpark at C3 AI to spread big data workloads across cluster nodes.</li><li>Built pipelines from a fleet of transactional databases into reporting views, and tuned them for 40% better efficiency.</li><li>Prepared data for predictive models that detected electricity theft.</li></ul>
+      </div>
+      <div class="de-group">
+        <h3>Cloud, DevOps &amp; tooling</h3>
+        <div class="tags"><span class="tag">Azure Functions</span><span class="tag">Logic Apps</span><span class="tag">Container Apps</span><span class="tag">Blob Storage</span><span class="tag">Microsoft Entra</span><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Terraform</span><span class="tag">Git &amp; GitHub</span><span class="tag">Azure DevOps</span><span class="tag">Claude Code</span><span class="tag">GitHub Copilot</span></div>
+        <ul><li>Orchestrated document pipelines with Azure Functions and Logic Apps, moving data from Cosmos DB to Azure SQL.</li><li>Moved the team's code to GitHub with branching and pull requests.</li><li>Use Claude Code to build Airflow DAGs, dbt models and Python ETL in about half the time.</li></ul>
+      </div>
+      <div class="de-group">
+        <h3>BI &amp; data serving</h3>
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Tableau</span><span class="tag">Looker</span><span class="tag">MicroStrategy</span><span class="tag">Streamlit</span><span class="tag">Power Apps</span></div>
+        <ul><li>Built Power BI, Tableau and MicroStrategy dashboards with drill-down for business leaders.</li><li>Standardized dashboard templates and put Power BI reports under version control.</li><li>Microsoft Certified: Power BI Data Analyst Associate.</li></ul>
+      </div>
+      <div class="de-group">
+        <h3>Ways of working</h3>
+        <div class="tags"><span class="tag">Requirements gathering</span><span class="tag">KPI definition</span><span class="tag">Data quality</span><span class="tag">Source-to-target mapping</span><span class="tag">Stakeholder training</span><span class="tag">Project delivery</span></div>
+        <ul><li>Lead requirements sessions and turn business needs into technical specs.</li><li>Define KPIs with directors and leadership, and design pipelines with clear mappings and transformations.</li><li>Ran training sessions that built a data-driven culture at Ubisoft.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <div class="section-head"><span class="num">03</span><h2>Results</h2></div>
+    <div class="wins">
+      <div class="win"><b>2 hrs → 5 min</b><span>Manual data loads moved to Airflow, and analysts now run them themselves</span></div>
+      <div class="win"><b>Up to 40%</b><span>efficiency gains from tuned SQL data models and pipelines</span></div>
+      <div class="win"><b>Teradata → Snowflake</b><span>Led the warehouse migration at Ubisoft</span></div>
+      <div class="win"><b>Cosmos DB → Azure SQL</b><span>Pipelines rebuilt and Power BI repointed to the new source</span></div>
+      <div class="win"><b>Excel + Access → Fabric</b><span>Legacy ETL consolidated into one medallion lakehouse</span></div>
+      <div class="win"><b>15+ years</b><span>building warehouses, pipelines and BI</span></div>
+    </div>
+    <p class="more"><a href="index.html#projects">See the projects behind these →</a></p>
+  </div>
+</section>
+
+<footer>© 2026 Abhishek Vengati · <a href="index.html">Back to home</a></footer>
+</body>
+</html>
