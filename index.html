@@ -150,7 +150,7 @@
           <div class="where">HF&amp;H Consultants · Document AI · Azure</div>
           <dl>
             <div><dt>Problem</dt><dd>Key contract fields were entered by hand, and early AI extraction wasn't accurate enough to trust.</dd></div>
-            <div><dt>What I built</dt><dd>An extractor using Azure Content Understanding, orchestrated by Azure Functions and Logic Apps, with an evaluation screen against golden QC data and a prompt-refinement feedback loop.</dd></div>
+            <div><dt>What I built</dt><dd>An extractor using Azure Content Understanding, orchestrated by Azure Functions and Logic Apps, with an evaluation screen against golden QC data and a prompt-refinement feedback loop. The feedback loop turns reviewer corrections into human-approved prompt rewrites, and scores each new version against the golden QC values over repeat runs. That raised accuracy from 59% to 80% across iterations 5–10, and it also exposed conflicting corrections and fields that got worse.</dd></div>
           </dl>
           <div class="flow">
             <span class="node">Agreements</span><span class="arrow">→</span>
@@ -160,7 +160,7 @@
             <span class="node">Power BI</span>
           </div>
         </div>
-        <div class="metric"><b>60% → 79%</b><span>extraction accuracy</span></div>
+        <div class="metric"><b>59% → 80%</b><span>extraction accuracy across iterations 5–10</span></div>
         <figure class="design">
           <a href="designs/extractor-overview.png" target="_blank" rel="noopener"><img src="designs/extractor-overview.png" alt="How the AI document field extractor works: contract PDFs are prepared and AI extracts about 150 fields into a system of record; reviewers verify values beside the PDF page, feeding reporting and the contracts chatbot; reviewer corrections drive a prompt loop, human approval and accuracy evals that produce a new AI version for the next run." loading="lazy"></a>
           <figcaption>How it works: a high-level design. Click to enlarge.</figcaption>
