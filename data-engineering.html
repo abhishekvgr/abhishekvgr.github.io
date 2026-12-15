@@ -154,6 +154,10 @@
         </div>
         <div class="metric"><b>7 / 7</b><span>eval questions passing, with every claim cited and checked</span></div>
         <figure class="design">
+          <img src="designs/lakehouse-rag-demo.gif" alt="Demo of the chatbot: asked to compare Apple's and Nvidia's total revenue, it returns a table with each figure cited and a Grounded badge; asked for Tesla's top risks, it returns a cited summary marked Grounded; asked about Netflix, which isn't loaded, it replies that the filings don't cover that." loading="lazy">
+          <figcaption>Demo: three questions on the live Databricks workspace.</figcaption>
+        </figure>
+        <figure class="design">
           <a href="designs/lakehouse-rag-architecture.png" target="_blank" rel="noopener"><img src="designs/lakehouse-rag-architecture.png" alt="Lakehouse RAG Chatbot architecture: SEC EDGAR 10-K filings land in a bronze Delta table, which feeds silver LLM-extracted facts and gold text chunks in Vector Search; a question finds the facts and chunks, an LLM drafts a cited answer, and a grounding check verifies it; changes ship through pull requests, CI, deploy and evals." loading="lazy"></a>
           <figcaption>Architecture. Click to enlarge.</figcaption>
         </figure>
