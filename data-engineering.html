@@ -130,9 +130,28 @@
   </div>
 </section>
 
+<section id="databricks">
+  <div class="wrap">
+    <div class="section-head"><span class="num">05</span><h2>Databricks lakehouse project</h2></div>
+    <p class="fun-intro" style="margin-top:-16px">While preparing for the Databricks Data Engineer Associate certification, I built an open-source <a href="index.html#projects">Lakehouse RAG Chatbot</a> on Databricks. It answers questions about public companies' annual reports, citing a source for every claim. <a href="https://github.com/abhishekvgr/lakehouse-rag-chatbot" target="_blank" rel="noopener">View the code on GitHub →</a></p>
+    <div class="de-groups">
+      <div class="de-group">
+        <h3>Lakehouse pipeline</h3>
+        <div class="tags"><span class="tag">Delta Lake</span><span class="tag">Unity Catalog</span><span class="tag">Medallion architecture</span><span class="tag">Change Data Feed</span><span class="tag">Serverless jobs</span><span class="tag">Vector Search</span><span class="tag">Foundation Model APIs</span><span class="tag">SQL warehouse</span></div>
+        <ul><li>Loads the latest 10-K for 10 companies from SEC EDGAR into a bronze Delta table, with a rate-limited client.</li><li>Silver: an LLM extracts 10 key facts per filing as JSON, each with the section and quote it came from. Malformed replies are dropped, not repaired.</li><li>Gold: about 2,900 text chunks split by 10-K Item, kept in sync with a Vector Search index through Change Data Feed.</li></ul>
+      </div>
+      <div class="de-group">
+        <h3>Deployment &amp; quality</h3>
+        <div class="tags"><span class="tag">Asset Bundles</span><span class="tag">Databricks Apps</span><span class="tag">GitHub Actions</span><span class="tag">Service principal auth</span><span class="tag">pytest</span><span class="tag">ruff</span><span class="tag">Evals</span></div>
+        <ul><li>The job and the chat app are defined in one Databricks Asset Bundle and deployed with a single command or a GitHub Actions workflow.</li><li>A grounding check runs before any answer is shown. It catches made-up citations and numbers that aren't in the cited source, and strikes through unsupported sentences.</li><li>Unit tests run without a workspace, and an eval suite scores the live app (7 of 7 passing).</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="certifications">
   <div class="wrap">
-    <div class="section-head"><span class="num">05</span><h2>Certifications</h2></div>
+    <div class="section-head"><span class="num">06</span><h2>Certifications</h2></div>
     <div class="cert-cards">
       <figure class="cert-card">
         <img src="certs/fabric-data-engineer.jpg" alt="Microsoft Certified: Fabric Data Engineer Associate certificate for Abhishek Vengati" loading="lazy">
