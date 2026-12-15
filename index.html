@@ -16,7 +16,6 @@
   <div class="wrap">
     <a class="brand" href="#top">Abhishek Vengati</a>
     <ul>
-      <li><a href="#contact">Contact</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -25,6 +24,7 @@
       <li><a href="ml-ai.html">ML AI</a></li>
       <li><a href="project-management.html">Project Management</a></li>
       <li><a href="fun-projects.html">Fun Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
 </nav>
@@ -36,7 +36,7 @@
     <h1>I build data pipelines and <span>production AI</span> that give people their hours back.</h1>
     <p class="lede">15+ years building data warehouses, ETL pipelines and BI at Ubisoft, C3 AI and HF&amp;H Consultants. Today I ship RAG chatbots, AI agents and Airflow-orchestrated pipelines.</p>
     </div>
-    <img class="avatar" src="profile.jpg" alt="Abhishek Vengati" onerror="this.remove()">
+    <img width="600" height="600" class="avatar" src="profile.jpg" alt="Abhishek Vengati" onerror="this.remove()">
     </div>
     <div class="cta">
       <a class="btn primary" href="#projects">See my work</a>
@@ -53,18 +53,6 @@
     </div>
   </div>
 </header>
-
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>Let's build something useful together.</h2>
-    <p>I'm open to Data &amp; AI Engineering roles. I'd love to hear what you're working on.</p>
-    <div class="cta">
-      <a class="btn primary" href="mailto:abhishekvr@gmail.com">abhishekvr@gmail.com</a>
-      <a class="btn" href="https://linkedin.com/in/abhishekvengati" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-    </div>
-  </div>
-</section>
 
 <section id="about">
   <div class="wrap">
@@ -112,11 +100,11 @@
         </div>
         <div class="metric"><b>7 / 7</b><span>eval questions passing, with every claim cited and checked</span></div>
         <figure class="design">
-          <img src="designs/lakehouse-rag-demo.gif" alt="Demo of the chatbot: asked to compare Apple's and Nvidia's total revenue, it returns a table with each figure cited and a Grounded badge; asked for Tesla's top risks, it returns a cited summary marked Grounded; asked about Netflix, which isn't loaded, it replies that the filings don't cover that." loading="lazy">
+          <img width="880" height="608" src="designs/lakehouse-rag-demo.gif" alt="Demo of the chatbot: asked to compare Apple's and Nvidia's total revenue, it returns a table with each figure cited and a Grounded badge; asked for Tesla's top risks, it returns a cited summary marked Grounded; asked about Netflix, which isn't loaded, it replies that the filings don't cover that." loading="lazy">
           <figcaption>Demo: three questions on the live Databricks workspace.</figcaption>
         </figure>
         <figure class="design">
-          <a href="designs/lakehouse-rag-architecture.png" target="_blank" rel="noopener"><img src="designs/lakehouse-rag-architecture.png" alt="Lakehouse RAG Chatbot architecture: SEC EDGAR 10-K filings land in a bronze Delta table, which feeds silver LLM-extracted facts and gold text chunks in Vector Search; a question finds the facts and chunks, an LLM drafts a cited answer, and a grounding check verifies it; changes ship through pull requests, CI, deploy and evals." loading="lazy"></a>
+          <a href="designs/lakehouse-rag-architecture.png" target="_blank" rel="noopener"><img width="1600" height="1149" src="designs/lakehouse-rag-architecture.png" alt="Lakehouse RAG Chatbot architecture: SEC EDGAR 10-K filings land in a bronze Delta table, which feeds silver LLM-extracted facts and gold text chunks in Vector Search; a question finds the facts and chunks, an LLM drafts a cited answer, and a grounding check verifies it; changes ship through pull requests, CI, deploy and evals." loading="lazy"></a>
           <figcaption>Architecture. Click to enlarge.</figcaption>
         </figure>
       </article>
@@ -139,7 +127,7 @@
         </div>
         <div class="metric"><b>30 min → seconds</b><span>per clause lookup</span></div>
         <figure class="design">
-          <a href="designs/contracts-ai-overview.png" target="_blank" rel="noopener"><img src="designs/contracts-ai-overview.png" alt="How the Contracts AI Chatbot works: contract PDFs go through AI extraction and human review into a knowledge base of verified facts; a question finds the relevant facts, an LLM writes a cited answer, a grounding check verifies every claim, and the answer links to the PDF page." loading="lazy"></a>
+          <a href="designs/contracts-ai-overview.png" target="_blank" rel="noopener"><img width="1600" height="916" src="designs/contracts-ai-overview.png" alt="How the Contracts AI Chatbot works: contract PDFs go through AI extraction and human review into a knowledge base of verified facts; a question finds the relevant facts, an LLM writes a cited answer, a grounding check verifies every claim, and the answer links to the PDF page." loading="lazy"></a>
           <figcaption>How it works: a high-level design. Click to enlarge.</figcaption>
         </figure>
       </article>
@@ -162,7 +150,7 @@
         </div>
         <div class="metric"><b>59% → 80%</b><span>extraction accuracy across iterations 5–10</span></div>
         <figure class="design">
-          <a href="designs/extractor-overview.png" target="_blank" rel="noopener"><img src="designs/extractor-overview.png" alt="How the AI document field extractor works: contract PDFs are prepared and AI extracts about 150 fields into a system of record; reviewers verify values beside the PDF page, feeding reporting and the contracts chatbot; reviewer corrections drive a prompt loop, human approval and accuracy evals that produce a new AI version for the next run." loading="lazy"></a>
+          <a href="designs/extractor-overview.png" target="_blank" rel="noopener"><img width="1600" height="1134" src="designs/extractor-overview.png" alt="How the AI document field extractor works: contract PDFs are prepared and AI extracts about 150 fields into a system of record; reviewers verify values beside the PDF page, feeding reporting and the contracts chatbot; reviewer corrections drive a prompt loop, human approval and accuracy evals that produce a new AI version for the next run." loading="lazy"></a>
           <figcaption>How it works: a high-level design. Click to enlarge.</figcaption>
         </figure>
       </article>
@@ -273,11 +261,11 @@
     <div class="section-head"><span class="num">05</span><h2>Certifications &amp; education</h2></div>
     <div class="cert-cards">
       <figure class="cert-card">
-        <img src="certs/fabric-data-engineer.jpg" alt="Microsoft Certified: Fabric Data Engineer Associate certificate for Abhishek Vengati" loading="lazy">
+        <img width="1400" height="792" src="certs/fabric-data-engineer.jpg" alt="Microsoft Certified: Fabric Data Engineer Associate certificate for Abhishek Vengati" loading="lazy">
         <figcaption><b>Microsoft Certified: Fabric Data Engineer Associate</b><span>Earned October 9, 2026 · Valid until October 9, 2027</span><span class="id">Credential ID 962A48416D57363E</span><a class="verify" href="https://learn.microsoft.com/api/credentials/share/en-us/AbhishekVengatiReddy-3787/962A48416D57363E?sharingId=9106B258AF6809DC" target="_blank" rel="noopener">Verify on Microsoft Learn →</a></figcaption>
       </figure>
       <figure class="cert-card">
-        <img src="certs/power-bi-data-analyst.jpg" alt="Microsoft Certified: Power BI Data Analyst Associate certificate for Abhishek Vengati" loading="lazy">
+        <img width="1400" height="792" src="certs/power-bi-data-analyst.jpg" alt="Microsoft Certified: Power BI Data Analyst Associate certificate for Abhishek Vengati" loading="lazy">
         <figcaption><b>Microsoft Certified: Power BI Data Analyst Associate</b><span>Earned March 25, 2025 · Valid until March 26, 2027</span><span class="id">Credential ID 1E7BA1D11A12B62A</span><a class="verify" href="https://learn.microsoft.com/api/credentials/share/en-us/AbhishekVengatiReddy-3787/1E7BA1D11A12B62A?sharingId=9106B258AF6809DC" target="_blank" rel="noopener">Verify on Microsoft Learn →</a></figcaption>
       </figure>
       <figure class="cert-card soon">
@@ -299,6 +287,18 @@
   </div>
 </section>
 
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's build something useful together.</h2>
+    <p>I'm open to Data &amp; AI Engineering roles. I'd love to hear what you're working on.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:abhishekvr@gmail.com">abhishekvr@gmail.com</a>
+      <a class="btn" href="https://linkedin.com/in/abhishekvengati" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div>
+  </div>
+</section>
 
 <footer>© 2026 Abhishek Vengati</footer>
 

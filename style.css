@@ -10,7 +10,8 @@
     --radius: 14px;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+  img { max-width: 100%; height: auto; }
   body {
     font-family: "Inter", system-ui, -apple-system, Segoe UI, sans-serif;
     background: var(--bg);
