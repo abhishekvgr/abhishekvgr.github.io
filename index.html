@@ -83,30 +83,6 @@
 
       <article class="project">
         <div>
-          <h3>Lakehouse RAG Chatbot</h3>
-          <div class="where">Personal project · Open source · Databricks</div>
-          <dl>
-            <div><dt>Problem</dt><dd>Annual reports (SEC 10-Ks) run to hundreds of pages, and a chatbot that answers from them is only useful if every figure can be trusted.</dd></div>
-            <div><dt>What I built</dt><dd>A Databricks lakehouse that loads 10 companies' 10-Ks into Delta tables (bronze, silver, gold), extracts key facts with an LLM, and indexes the text in Vector Search. The chat app cites a source for every claim and checks each one before showing it. It's deployed with Asset Bundles and GitHub Actions, and scored by an eval suite.</dd></div>
-          </dl>
-          <div class="flow">
-            <span class="node">SEC EDGAR</span><span class="arrow">→</span>
-            <span class="node">Delta Lake</span><span class="arrow">→</span>
-            <span class="node">LLM facts + Vector Search</span><span class="arrow">→</span>
-            <span class="node">Grounding check</span><span class="arrow">→</span>
-            <span class="node">Databricks App</span>
-          </div>
-          <a class="repo" href="https://github.com/abhishekvgr/lakehouse-rag-chatbot" target="_blank" rel="noopener">View the code on GitHub →</a>
-        </div>
-        <div class="metric"><b>7 / 7</b><span>eval questions passing, with every claim cited and checked</span></div>
-        <figure class="design">
-          <a href="designs/lakehouse-rag-architecture.png" target="_blank" rel="noopener"><img src="designs/lakehouse-rag-architecture.png" alt="Lakehouse RAG Chatbot architecture: SEC EDGAR 10-K filings land in a bronze Delta table, which feeds silver LLM-extracted facts and gold text chunks in Vector Search; a question finds the facts and chunks, an LLM drafts a cited answer, and a grounding check verifies it; changes ship through pull requests, CI, deploy and evals." loading="lazy"></a>
-          <figcaption>Architecture. Click to enlarge.</figcaption>
-        </figure>
-      </article>
-
-      <article class="project">
-        <div>
           <h3>Contracts AI Chatbot</h3>
           <div class="where">HF&amp;H Consultants · Generative AI · Rolled out company-wide and to clients</div>
           <dl>
