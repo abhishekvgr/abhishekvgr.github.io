@@ -156,6 +156,7 @@
   .job .co { color: var(--accent); font-weight: 600; }
   .job ul { margin-top: 10px; padding-left: 18px; color: #333a42; }
   .job li { margin-top: 6px; }
+  .job .tags { margin-top: 12px; padding-left: 0; }
   .earlier { margin-top: 28px; color: var(--muted); font-size: 15px; }
 
   /* Skills */
