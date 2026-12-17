@@ -196,11 +196,29 @@
 
       <article class="project">
         <div>
+          <h3>Global Supply Chain Reporting</h3>
+          <div class="where">Ubisoft · Supply chain analytics · Project lead</div>
+          <dl>
+            <div><dt>Problem</dt><dd>Supply chain teams around the world needed answers on inventory and manufacturing for each game, but that data was spread across many source systems.</dd></div>
+            <div><dt>What I did</dt><dd>Gathered requirements with the supply chain directors and turned them into a data warehouse design. Then built the ETL that pulls supply chain data from each source into one reporting schema, and the dashboards that answer the directors' key questions on inventory and manufacturing KPIs for every game.</dd></div>
+          </dl>
+          <div class="flow">
+            <span class="node">Supply chain sources</span><span class="arrow">→</span>
+            <span class="node">ETL</span><span class="arrow">→</span>
+            <span class="node">Reporting schema</span><span class="arrow">→</span>
+            <span class="node">KPI dashboards</span>
+          </div>
+        </div>
+        <div class="metric"><b>Worldwide</b><span>supply chain teams working from one source of inventory and manufacturing KPIs</span></div>
+      </article>
+
+      <article class="project">
+        <div>
           <h3>Teradata to Snowflake Migration</h3>
           <div class="where">Ubisoft · Data platform · Team lead</div>
           <dl>
             <div><dt>Problem</dt><dd>Reporting for sales, finance, player activity and supply chain ran on a legacy Teradata warehouse.</dd></div>
-            <div><dt>What I did</dt><dd>Led the development team that migrated 100+ tables and their pipelines in the Sales and Finance domains from Teradata to Snowflake, and coached developers, analysts and engineers on working in Snowflake.</dd></div>
+            <div><dt>What I did</dt><dd>Led the development team that migrated 150+ tables and their pipelines in the Sales and Finance domains from Teradata to Snowflake, and coached developers, analysts and engineers on working in Snowflake.</dd></div>
           </dl>
           <div class="flow">
             <span class="node">Teradata</span><span class="arrow">→</span>
@@ -209,7 +227,7 @@
             <span class="node">Tableau / Power BI</span>
           </div>
         </div>
-        <div class="metric"><b>100+ tables</b><span>and their pipelines migrated, across Sales and Finance</span></div>
+        <div class="metric"><b>150+ tables</b><span>and their pipelines migrated, across Sales and Finance</span></div>
       </article>
 
     </div>
@@ -233,7 +251,7 @@
         <header><h3>Senior Data &amp; Analytics Engineer · <span class="co">Ubisoft</span></h3><span class="dates">Sep 2016 – Feb 2025</span></header>
         <ul>
           <li>Led BI projects end to end: ran requirements sessions with business stakeholders, turned their needs into technical specs, and owned scope, timelines, staffing and a shared priority list with each business team.</li>
-          <li>Led the team that migrated 100+ Sales and Finance tables and their pipelines from Teradata to Snowflake.</li>
+          <li>Led the team that migrated 150+ Sales and Finance tables and their pipelines from Teradata to Snowflake.</li>
           <li><b>Financial planning for the CEO:</b> built the warehouse, pipelines and dashboards that brought player activity, sales and forecast data for every game together into KPIs per game installment. They guided decisions on games that weren't profitable and helped cut operating costs by 20%.</li>
           <li><b>Global supply chain:</b> gathered requirements from supply chain directors, then built a warehouse that pulled supply chain data from many source systems into one reporting schema. Its dashboards answer inventory and manufacturing questions for each game, for supply chain teams worldwide.</li>
           <li>Built Informatica pipelines into Teradata, then, after the migration, Airflow-orchestrated pipelines that load data from AWS S3 into Snowflake and transform it with dbt, all with clear definitions, mappings and transformations. Automated recurring data processes with Python.</li>
