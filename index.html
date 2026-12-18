@@ -112,6 +112,30 @@
 
       <article class="project">
         <div>
+          <h3>One Pipeline, Three Platforms</h3>
+          <div class="where">Personal project · Open source · Airflow + dbt · Databricks · Microsoft Fabric</div>
+          <dl>
+            <div><dt>Problem</dt><dd>Teams usually pick a data platform on vendor claims. I wanted measured numbers: the same pipeline, the same data and the same output on each platform.</dd></div>
+            <div><dt>What I built</dt><dd>One bronze/silver/gold pipeline over U.S. Census demographic and housing data, deployed and run for real on Airflow + dbt (Postgres), Databricks and Microsoft Fabric. A shared contract keeps the gold layers identical, and CI checks them row by row. Every build, deploy and run step is timed, and a Power BI report (Direct Lake) shows the demographic trends next to the benchmarks.</dd></div>
+          </dl>
+          <div class="flow">
+            <span class="node">Census Excel</span><span class="arrow">→</span>
+            <span class="node">Bronze (1 table / year)</span><span class="arrow">→</span>
+            <span class="node">Silver star schema</span><span class="arrow">→</span>
+            <span class="node">Gold KPIs ×3 platforms</span><span class="arrow">→</span>
+            <span class="node">Power BI</span>
+          </div>
+          <a class="repo" href="https://github.com/abhishekvgr/medallion-airflowdbt-databricks-fabric-compare" target="_blank" rel="noopener">View the code on GitHub →</a>
+        </div>
+        <div class="metric"><b>8 / 8</b><span>gold tables identical across all three platforms, checked row by row</span></div>
+        <figure class="design">
+          <a href="designs/medallion-benchmarks.png" target="_blank" rel="noopener"><img width="1600" height="913" src="designs/medallion-benchmarks.png" alt="Power BI benchmarks page comparing Airflow + dbt, Databricks and Fabric: median run time per layer, cold vs warm end-to-end run time (about 8 seconds, 121 seconds and 545 seconds), build time, deploy time, every run, and a 13-attribute tool scorecard (53, 52 and 41)." loading="lazy"></a>
+          <figcaption>Benchmarks page from the Power BI report. Click to enlarge.</figcaption>
+        </figure>
+      </article>
+
+      <article class="project">
+        <div>
           <h3>Contracts AI Chatbot</h3>
           <div class="where">HF&amp;H Consultants · Generative AI · Rolled out company-wide and to clients</div>
           <dl>
