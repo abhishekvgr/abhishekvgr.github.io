@@ -20,8 +20,16 @@
       <li><a href="index.html#experience">Experience</a></li>
       <li><a href="index.html#skills">Skills</a></li>
       <li><a href="data-engineering.html">Data Engineering</a></li>
-      <li><a href="knowledge-base.html" aria-current="page" style="color:var(--ink)">Knowledge Base</a></li>
-      <li class="dropdown"><span class="drop-label" tabindex="0">Education</span>
+      <li class="dropdown current"><button class="drop-label" type="button" aria-expanded="false">Knowledge Base</button>
+        <ul class="menu">
+          <li><a href="knowledge-base.html" aria-current="page">All projects</a></li>
+          <li><a href="#data-engineering">Data Engineering</a></li>
+          <li><a href="#ai-engineering">AI Engineering</a></li>
+          <li><a href="#analytical-engineering">Analytical Engineering</a></li>
+          <li><a href="#miscellaneous">Miscellaneous</a></li>
+        </ul>
+      </li>
+      <li class="dropdown"><button class="drop-label" type="button" aria-expanded="false">Education</button>
         <ul class="menu">
           <li><a href="ml-ai.html">ML AI</a></li>
           <li><a href="project-management.html">Project Management</a></li>
@@ -199,6 +207,7 @@
     });
   });
 </script>
+<script src="nav.js" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e665af567b5148629d2e4f0d28dcdb02"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
