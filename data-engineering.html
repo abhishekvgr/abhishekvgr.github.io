@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Data Engineering — Abhishek Vengati</title>
-<meta name="description" content="Data engineering skills and tools used by Abhishek Vengati: Airflow, dbt, Fabric, Snowflake, SQL, Python, PySpark, Azure and more.">
+<meta name="description" content="Data engineering skills and tools used by Abhishek Vengati: Airflow, dbt, Fabric, Databricks, Snowflake, SQL, Python, PySpark, Azure and more.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -43,7 +43,7 @@
   <div class="wrap">
     <div class="eyebrow">15+ years · Pipelines, warehouses &amp; BI</div>
     <h1>Data <span>engineering</span> toolkit</h1>
-    <p class="lede">The skills and tools I've used to move, model and serve data at HF&amp;H Consultants, Ubisoft, C3 AI and earlier BI roles, from legacy ETL to Airflow, dbt and Microsoft Fabric.</p>
+    <p class="lede">The skills and tools I've used to move, model and serve data at HF&amp;H Consultants, Ubisoft, C3 AI and earlier BI roles, from legacy ETL to Airflow, dbt, Microsoft Fabric and Databricks.</p>
   </div>
 </header>
 
@@ -52,9 +52,9 @@
     <div class="section-head"><span class="num">01</span><h2>How I build a pipeline</h2></div>
     <div class="arch">
       <div class="stage"><span class="n">01 · Sources</span><h3>Ingest from</h3><div class="tags"><span class="tag">REST APIs</span><span class="tag">Web scraping</span><span class="tag">Transactional DBs</span><span class="tag">Files &amp; Excel</span><span class="tag">Access</span><span class="tag">Survey data</span></div></div>
-      <div class="stage"><span class="n">02 · Ingest</span><h3>Move &amp; orchestrate</h3><div class="tags"><span class="tag">Airflow</span><span class="tag">Azure Data Factory</span><span class="tag">Fivetran</span><span class="tag">Informatica</span><span class="tag">Logic Apps</span></div></div>
+      <div class="stage"><span class="n">02 · Ingest</span><h3>Move &amp; orchestrate</h3><div class="tags"><span class="tag">Airflow</span><span class="tag">Azure Data Factory</span><span class="tag">Fivetran</span><span class="tag">Informatica</span><span class="tag">Logic Apps</span><span class="tag">Databricks Jobs</span></div></div>
       <div class="stage"><span class="n">03 · Transform</span><h3>Model &amp; clean</h3><div class="tags"><span class="tag">dbt</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">PySpark</span><span class="tag">Pandas</span></div></div>
-      <div class="stage"><span class="n">04 · Store</span><h3>Warehouse &amp; lakehouse</h3><div class="tags"><span class="tag">Snowflake</span><span class="tag">Fabric lakehouse</span><span class="tag">Azure SQL</span><span class="tag">SQL Server</span><span class="tag">Cosmos DB</span></div></div>
+      <div class="stage"><span class="n">04 · Store</span><h3>Warehouse &amp; lakehouse</h3><div class="tags"><span class="tag">Snowflake</span><span class="tag">Fabric lakehouse</span><span class="tag">Databricks</span><span class="tag">Delta Lake</span><span class="tag">Azure SQL</span><span class="tag">SQL Server</span><span class="tag">Cosmos DB</span></div></div>
       <div class="stage"><span class="n">05 · Serve</span><h3>Report &amp; apps</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Looker</span><span class="tag">MicroStrategy</span><span class="tag">Streamlit</span></div></div>
     </div>
   </div>
@@ -71,8 +71,8 @@
       </div>
       <div class="de-group">
         <h3>Lakehouse &amp; data modeling</h3>
-        <div class="tags"><span class="tag">Microsoft Fabric</span><span class="tag">Medallion architecture</span><span class="tag">Lakehouse</span><span class="tag">Dimensional modeling</span><span class="tag">Data warehousing</span></div>
-        <ul><li>Designed Fabric models on bronze, silver and gold layers that feed Power BI dashboards.</li><li>Migrated legacy Excel, Access and Power Automate ETL into a single Fabric lakehouse as one source of truth.</li><li>Microsoft Certified: Fabric Data Engineer Associate.</li></ul>
+        <div class="tags"><span class="tag">Microsoft Fabric</span><span class="tag">Databricks</span><span class="tag">Delta Lake</span><span class="tag">Unity Catalog</span><span class="tag">Medallion architecture</span><span class="tag">Lakehouse</span><span class="tag">Dimensional modeling</span><span class="tag">Data warehousing</span></div>
+        <ul><li>Designed Fabric models on bronze, silver and gold layers that feed Power BI dashboards.</li><li>Migrated legacy Excel, Access and Power Automate ETL into a single Fabric lakehouse as one source of truth.</li><li>Built the same medallion pipeline on both Databricks and Fabric, with the gold layers checked row by row to be identical, and timed each platform's build, deploy and run.</li><li>Microsoft Certified: Fabric Data Engineer Associate; preparing for Databricks Certified Data Engineer Associate.</li></ul>
       </div>
       <div class="de-group">
         <h3>Warehouses &amp; databases</h3>
@@ -137,6 +137,7 @@
       <div class="win"><b>Teradata → Snowflake</b><span>Led the migration of 150+ Sales and Finance tables and their pipelines at Ubisoft</span></div>
       <div class="win"><b>Cosmos DB → Azure SQL</b><span>Pipelines rebuilt and Power BI repointed to the new source</span></div>
       <div class="win"><b>Excel + Access → Fabric</b><span>Legacy ETL consolidated into one medallion lakehouse</span></div>
+      <div class="win"><b>Databricks + Fabric</b><span>One medallion pipeline on Databricks, Fabric and Airflow + dbt, with all 8 gold tables identical</span></div>
       <div class="win"><b>15+ years</b><span>building warehouses, pipelines and BI</span></div>
     </div>
     <p class="more"><a href="index.html#projects">See the projects behind these →</a></p>
