@@ -301,8 +301,12 @@
   nav li.dropdown .menu a[aria-current="page"] { color: var(--accent); font-weight: 600; }
 
   /* Knowledge base */
-  .kb { display: grid; grid-template-columns: 250px 1fr; gap: 40px; align-items: start; }
-  .kb-side { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; }
+  .kb { display: grid; grid-template-columns: 310px 1fr; gap: 36px; align-items: start; }
+  .kb-side { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; overflow-x: hidden; scrollbar-width: none; }
+  .kb-side::-webkit-scrollbar { display: none; }
+  .kb-side ul ul { border-left: 0; padding: 0 0 4px 12px; margin-left: 0; }
+  .kb-side ul ul a { font-size: 13.5px; padding: 3px 0 3px 10px; }
+  .kb-sub { margin-left: 24px; padding-left: 16px; border-left: 2px solid var(--accent-soft); }
   .kb-side .kb-tools { display: flex; gap: 12px; font-size: 13px; margin-bottom: 12px; }
   .kb-side .kb-tools button { background: none; border: 0; padding: 0; color: var(--accent); font: inherit; cursor: pointer; }
   .kb-side .kb-tools button:hover { text-decoration: underline; }

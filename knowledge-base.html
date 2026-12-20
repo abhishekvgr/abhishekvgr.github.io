@@ -35,7 +35,6 @@
           <li><a href="project-management.html">Project Management</a></li>
         </ul>
       </li>
-      <li><a href="fun-projects.html">Fun Projects</a></li>
       <li><a href="index.html#contact">Contact</a></li>
     </ul>
   </div>
@@ -64,10 +63,17 @@
         </ul>
       </details>
       <details open>
-        <summary>AI Engineering <span class="count">2</span></summary>
+        <summary>AI Engineering <span class="count">5</span></summary>
         <ul>
           <li><a href="#lakehouse-rag">Lakehouse RAG Chatbot</a></li>
           <li><a href="#purdue-aiml">Purdue AI &amp; ML Coursework</a></li>
+          <li><a href="#ai-skool">AI-Skool: Claude Code Automations</a>
+            <ul>
+              <li><a href="#newsletter-automation">Newsletter Automation</a></li>
+              <li><a href="#scrapper">Scrapper</a></li>
+              <li><a href="#website-building">Website Building</a></li>
+            </ul>
+          </li>
         </ul>
       </details>
       <details open>
@@ -77,9 +83,8 @@
         </ul>
       </details>
       <details open>
-        <summary>Miscellaneous <span class="count">2</span></summary>
+        <summary>Miscellaneous <span class="count">1</span></summary>
         <ul>
-          <li><a href="#ai-skool">AI-Skool: Claude Code Automations</a></li>
           <li><a href="#portfolio-site">This Portfolio Site</a></li>
         </ul>
       </details>
@@ -139,6 +144,63 @@
             <a href="ml-ai.html">Program details →</a>
           </div>
         </article>
+
+        <article class="kb-card" id="ai-skool">
+          <h3>AI-Skool: Claude Code Automations</h3>
+          <div class="where">AI-Skool-Claude-AV · Python · HTML</div>
+          <p>Small, useful automations built with Claude Code using the WAT pattern: a markdown <b>workflow</b> the <b>agent</b> follows, calling small Python <b>tools</b>. Each one starts from a one-line prompt and ends with a real result. Three projects so far:</p>
+          <div class="links">
+            <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV" target="_blank" rel="noopener">Repository →</a>
+            <a href="fun-projects.html">Project write-ups →</a>
+          </div>
+        </article>
+
+        <div class="kb-sub">
+          <article class="kb-card" id="newsletter-automation">
+            <h3>Newsletter Automation</h3>
+            <div class="where">AI-Skool · Perplexity · Claude · Nano Banana · Gmail API</div>
+            <p>Give it a topic and it produces a finished newsletter as a Gmail draft. Perplexity researches the week's news with sources, Claude writes the issue, Nano Banana draws the infographics, and a Python tool renders email-safe HTML and creates the draft with the images inline.</p>
+            <ul class="points">
+              <li>Prompt: "write a newsletter about Agentic AI" → a six-story issue with three generated images.</li>
+              <li>The research cost about $0.02, and the three images took about 20 seconds.</li>
+            </ul>
+            <div class="tags"><span class="tag">Claude Code</span><span class="tag">Perplexity</span><span class="tag">Nano Banana</span><span class="tag">Gmail API</span><span class="tag">Python</span></div>
+            <div class="links">
+              <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/newsletter-automation" target="_blank" rel="noopener">Code →</a>
+              <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/newsletter-automation/examples/2026-10-22-agentic-ai" target="_blank" rel="noopener">Example run →</a>
+            </div>
+          </article>
+
+          <article class="kb-card" id="scrapper">
+            <h3>Scrapper</h3>
+            <div class="where">AI-Skool · Firecrawl · Python · Google Sheets API</div>
+            <p>A web-scraping toolkit built on Firecrawl. Claude checks a site with one scrape before spending money, then plans the run.</p>
+            <ul class="points">
+              <li><b>Job board → Google Sheet:</b> 20 data engineering jobs, 16 columns, for 24 credits.</li>
+              <li><b>Map any website:</b> 452 URLs grouped by purpose, for 2 credits.</li>
+              <li><b>Branding breakdown:</b> colors, fonts and button styles from a single scrape.</li>
+            </ul>
+            <div class="tags"><span class="tag">Claude Code</span><span class="tag">Firecrawl</span><span class="tag">Google Sheets API</span><span class="tag">Python</span></div>
+            <div class="links">
+              <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/scrapper" target="_blank" rel="noopener">Code →</a>
+              <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/scrapper/examples/2026-10-22-dailyremote-data-engineering" target="_blank" rel="noopener">Example run →</a>
+            </div>
+          </article>
+
+          <article class="kb-card" id="website-building">
+            <h3>Website Building</h3>
+            <div class="where">AI-Skool · HTML · Tailwind · particles.js</div>
+            <p>A landing page for AV AI DE Society, a community of data engineers who use AI agents. Claude rebuilt a reference site's layout from a screenshot, ported two React background effects to plain JavaScript, and filled every section with real results from the other projects.</p>
+            <ul class="points">
+              <li>Six prompts, from layout clone to brand pass to the final particle hero, with screenshot checks along the way.</li>
+            </ul>
+            <div class="tags"><span class="tag">Claude Code</span><span class="tag">HTML</span><span class="tag">Tailwind</span><span class="tag">particles.js</span></div>
+            <div class="links">
+              <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/website%20building" target="_blank" rel="noopener">Code →</a>
+              <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV/tree/main/website%20building/examples/2026-10-22-de-society-site" target="_blank" rel="noopener">Example run →</a>
+            </div>
+          </article>
+        </div>
       </div>
 
       <div class="kb-cat">
@@ -165,23 +227,7 @@
 
       <div class="kb-cat">
         <h2 id="miscellaneous">Miscellaneous</h2>
-        <p class="intro">Side projects and automations.</p>
-
-        <article class="kb-card" id="ai-skool">
-          <h3>AI-Skool: Claude Code Automations</h3>
-          <div class="where">AI-Skool-Claude-AV · Python · HTML</div>
-          <p>Small, useful automations built with Claude Code using the WAT pattern: a markdown workflow the agent follows, calling small Python tools.</p>
-          <ul class="points">
-            <li><b>Newsletter Automation:</b> topic in, Gmail draft out, with Perplexity research, Claude writing and generated infographics.</li>
-            <li><b>Scrapper:</b> Firecrawl-based scraping into Google Sheets, site maps and branding breakdowns.</li>
-            <li><b>Website Building:</b> a landing page rebuilt from a reference screenshot in six prompts.</li>
-          </ul>
-          <div class="tags"><span class="tag">Claude Code</span><span class="tag">Perplexity</span><span class="tag">Firecrawl</span><span class="tag">Gmail API</span><span class="tag">Google Sheets API</span></div>
-          <div class="links">
-            <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV" target="_blank" rel="noopener">Repository →</a>
-            <a href="fun-projects.html">Project write-ups →</a>
-          </div>
-        </article>
+        <p class="intro">Everything else.</p>
 
         <article class="kb-card" id="portfolio-site">
           <h3>This Portfolio Site</h3>
