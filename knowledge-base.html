@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knowledge Base — Abhishek Vengati</title>
+<meta name="description" content="Abhishek Vengati — an overview of every public GitHub project, grouped by data engineering, AI engineering, analytical engineering and miscellaneous.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">Abhishek Vengati</a>
+    <ul>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="data-engineering.html">Data Engineering</a></li>
+      <li><a href="knowledge-base.html" aria-current="page" style="color:var(--ink)">Knowledge Base</a></li>
+      <li class="dropdown"><span class="drop-label" tabindex="0">Education</span>
+        <ul class="menu">
+          <li><a href="ml-ai.html">ML AI</a></li>
+          <li><a href="project-management.html">Project Management</a></li>
+        </ul>
+      </li>
+      <li><a href="fun-projects.html">Fun Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top" style="padding-bottom:24px">
+  <div class="wrap">
+    <div class="eyebrow">GitHub · Project overviews</div>
+    <h1>Knowledge <span>base</span></h1>
+    <p class="lede">Every public project on my <a href="https://github.com/abhishekvgr" target="_blank" rel="noopener">GitHub</a>: what it does, how it's built, and where to start reading the code.</p>
+  </div>
+</header>
+
+<section style="border-top:0;padding-top:24px">
+  <div class="wrap kb">
+
+    <aside class="kb-side" aria-label="Knowledge base menu">
+      <div class="kb-tools">
+        <button type="button" data-kb="open">Expand all</button>
+        <button type="button" data-kb="close">Collapse all</button>
+      </div>
+      <details open>
+        <summary>Data Engineering <span class="count">1</span></summary>
+        <ul>
+          <li><a href="#medallion">One Pipeline, Three Platforms</a></li>
+        </ul>
+      </details>
+      <details open>
+        <summary>AI Engineering <span class="count">2</span></summary>
+        <ul>
+          <li><a href="#lakehouse-rag">Lakehouse RAG Chatbot</a></li>
+          <li><a href="#purdue-aiml">Purdue AI &amp; ML Coursework</a></li>
+        </ul>
+      </details>
+      <details open>
+        <summary>Analytical Engineering <span class="count">1</span></summary>
+        <ul>
+          <li><a href="#census-analytics">Census Demographics: dbt + Power BI</a></li>
+        </ul>
+      </details>
+      <details open>
+        <summary>Miscellaneous <span class="count">2</span></summary>
+        <ul>
+          <li><a href="#ai-skool">AI-Skool: Claude Code Automations</a></li>
+          <li><a href="#portfolio-site">This Portfolio Site</a></li>
+        </ul>
+      </details>
+    </aside>
+
+    <div class="kb-main">
+
+      <div class="kb-cat">
+        <h2 id="data-engineering">Data Engineering</h2>
+        <p class="intro">Pipelines, medallion architecture and platform engineering.</p>
+
+        <article class="kb-card" id="medallion">
+          <h3>One Pipeline, Three Platforms</h3>
+          <div class="where">medallion-airflowdbt-databricks-fabric-compare · Python</div>
+          <p>One bronze → silver → gold pipeline over U.S. Census demographic and housing estimates (ACS DP05, 2023–2025), built and run for real on Airflow + dbt (Postgres), Databricks and Microsoft Fabric, with every build, deploy and run step timed.</p>
+          <ul class="points">
+            <li>A shared measure catalog and gold contract keep all three gold layers identical: 8/8 tables match, checked row by row in CI.</li>
+            <li>End-to-end median run: 8.4 s on Airflow + dbt, 120.8 s on Databricks, 544.8 s on Fabric (F2).</li>
+            <li>Deployed with <code>docker compose</code>, Databricks Asset Bundles and a Fabric deploy script.</li>
+          </ul>
+          <div class="tags"><span class="tag">Airflow</span><span class="tag">dbt</span><span class="tag">Postgres</span><span class="tag">Databricks</span><span class="tag">Delta Lake</span><span class="tag">Microsoft Fabric</span><span class="tag">GitHub Actions</span></div>
+          <div class="links">
+            <a href="https://github.com/abhishekvgr/medallion-airflowdbt-databricks-fabric-compare" target="_blank" rel="noopener">Repository →</a>
+            <a href="https://github.com/abhishekvgr/medallion-airflowdbt-databricks-fabric-compare/blob/main/docs/tool_comparison.md" target="_blank" rel="noopener">Tool comparison →</a>
+            <a href="index.html#projects">Case study →</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="kb-cat">
+        <h2 id="ai-engineering">AI Engineering</h2>
+        <p class="intro">RAG, LLM applications, evaluations and machine learning.</p>
+
+        <article class="kb-card" id="lakehouse-rag">
+          <h3>Lakehouse RAG Chatbot</h3>
+          <div class="where">lakehouse-rag-chatbot · Python · Databricks</div>
+          <p>Cited Q&amp;A over SEC 10-K filings for 10 companies. Every fact in an answer cites its source and is checked against it before the user sees it.</p>
+          <ul class="points">
+            <li>Bronze filings from SEC EDGAR, silver facts extracted by an LLM, gold chunks in a Vector Search index.</li>
+            <li>Two-layer grounding check: mechanical citation and number checks, then an LLM judge. Unsupported sentences are struck through.</li>
+            <li>Streamlit Databricks App, deployed with Asset Bundles and GitHub Actions, scored by an eval suite.</li>
+          </ul>
+          <div class="tags"><span class="tag">Databricks</span><span class="tag">Vector Search</span><span class="tag">Unity Catalog</span><span class="tag">RAG</span><span class="tag">LLM evals</span><span class="tag">Streamlit</span></div>
+          <div class="links">
+            <a href="https://github.com/abhishekvgr/lakehouse-rag-chatbot" target="_blank" rel="noopener">Repository →</a>
+            <a href="index.html#projects">Case study →</a>
+          </div>
+        </article>
+
+        <article class="kb-card" id="purdue-aiml">
+          <h3>Purdue AI &amp; ML Coursework</h3>
+          <div class="where">Purdue-PGP-AI-ML · Coursework</div>
+          <p>Exercises from the Purdue Post Graduate Program in AI and Machine Learning: seven core courses and five electives, from Python and statistics to deep learning, computer vision, NLP and generative AI.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">NLP</span><span class="tag">Generative AI</span></div>
+          <div class="links">
+            <a href="https://github.com/abhishekvgr/Purdue-PGP-AI-ML" target="_blank" rel="noopener">Repository →</a>
+            <a href="ml-ai.html">Program details →</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="kb-cat">
+        <h2 id="analytical-engineering">Analytical Engineering</h2>
+        <p class="intro">Dimensional models, metrics and BI reporting.</p>
+
+        <article class="kb-card" id="census-analytics">
+          <h3>Census Demographics: dbt + Power BI</h3>
+          <div class="where">Part of medallion-airflowdbt-databricks-fabric-compare · dbt · Power BI</div>
+          <p>The modeling and reporting layer of the medallion project: a silver star schema and eight gold trend and KPI marts in dbt, presented in a six-page Power BI report on Direct Lake.</p>
+          <ul class="points">
+            <li>Star schema: survey year, geography and measure dimensions around one estimate fact table, with dbt tests.</li>
+            <li>North Star metric, persons per housing unit: 2.3045 → 2.3178 → 2.3058 (2023–2025).</li>
+            <li>Ageing, dependency and diversity KPIs, plus MOE-based significance tests for detailed groups.</li>
+          </ul>
+          <div class="tags"><span class="tag">dbt</span><span class="tag">Star schema</span><span class="tag">Power BI</span><span class="tag">Direct Lake</span></div>
+          <div class="links">
+            <a href="https://github.com/abhishekvgr/medallion-airflowdbt-databricks-fabric-compare/tree/main/airflow_dbt" target="_blank" rel="noopener">dbt project →</a>
+            <a href="https://github.com/abhishekvgr/medallion-airflowdbt-databricks-fabric-compare/tree/main/powerbi" target="_blank" rel="noopener">Power BI report →</a>
+            <a href="https://github.com/abhishekvgr/medallion-airflowdbt-databricks-fabric-compare/blob/main/docs/data_model.md" target="_blank" rel="noopener">Data model →</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="kb-cat">
+        <h2 id="miscellaneous">Miscellaneous</h2>
+        <p class="intro">Side projects and automations.</p>
+
+        <article class="kb-card" id="ai-skool">
+          <h3>AI-Skool: Claude Code Automations</h3>
+          <div class="where">AI-Skool-Claude-AV · Python · HTML</div>
+          <p>Small, useful automations built with Claude Code using the WAT pattern: a markdown workflow the agent follows, calling small Python tools.</p>
+          <ul class="points">
+            <li><b>Newsletter Automation:</b> topic in, Gmail draft out, with Perplexity research, Claude writing and generated infographics.</li>
+            <li><b>Scrapper:</b> Firecrawl-based scraping into Google Sheets, site maps and branding breakdowns.</li>
+            <li><b>Website Building:</b> a landing page rebuilt from a reference screenshot in six prompts.</li>
+          </ul>
+          <div class="tags"><span class="tag">Claude Code</span><span class="tag">Perplexity</span><span class="tag">Firecrawl</span><span class="tag">Gmail API</span><span class="tag">Google Sheets API</span></div>
+          <div class="links">
+            <a href="https://github.com/abhishekvgr/AI-Skool-Claude-AV" target="_blank" rel="noopener">Repository →</a>
+            <a href="fun-projects.html">Project write-ups →</a>
+          </div>
+        </article>
+
+        <article class="kb-card" id="portfolio-site">
+          <h3>This Portfolio Site</h3>
+          <div class="where">abhishekvgr.github.io · HTML · CSS</div>
+          <p>The site you're reading: hand-written HTML and CSS with no framework or build step, hosted on GitHub Pages.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">GitHub Pages</span></div>
+          <div class="links">
+            <a href="https://github.com/abhishekvgr/abhishekvgr.github.io" target="_blank" rel="noopener">Repository →</a>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Abhishek Vengati · <a href="index.html">Back to home</a></footer>
+<script>
+  document.querySelectorAll('.kb-tools button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var open = b.dataset.kb === 'open';
+      document.querySelectorAll('.kb-side details').forEach(function (d) { d.open = open; });
+    });
+  });
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e665af567b5148629d2e4f0d28dcdb02"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
