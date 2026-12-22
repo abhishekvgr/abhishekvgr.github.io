@@ -258,7 +258,7 @@
 
   /* Project design figure */
   .project .design { grid-column: 1 / -1; margin: 0; }
-  .project .repo { display: inline-block; margin-top: 18px; font-weight: 600; font-size: 15px; }
+  .project .repo { display: inline-block; margin-top: 18px; margin-right: 24px; font-weight: 600; font-size: 15px; }
   .project .design img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
   .project .design figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
 
